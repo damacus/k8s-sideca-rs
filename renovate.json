@@ -27,7 +27,7 @@
       "description": "Automerge toolchain/base-image pins within the same major",
       "matchManagers": [
         "dockerfile",
-        "rust"
+        "rust-toolchain"
       ],
       "matchUpdateTypes": [
         "minor",
@@ -36,6 +36,23 @@
       "automerge": true,
       "automergeType": "pr",
       "platformAutomerge": true
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:checkedAutomerge"
+      ],
+      "matchPackageNames": [
+        "*"
+      ]
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:manualDigestUpdates"
+      ],
+      "matchUpdateTypes": [
+        "digest",
+        "pinDigest"
+      ]
     }
   ]
 }

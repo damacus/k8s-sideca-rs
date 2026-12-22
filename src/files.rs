@@ -365,8 +365,7 @@ impl Reconciler {
                     resource_version: if any_failed { None } else { resource_version },
                 },
             )
-            .map(|s| s.paths)
-            .unwrap_or_default();
+            .map_or_default(|s| s.paths);
 
         for stale in old.difference(&new_paths) {
             // Only remove what this resource still owns in the manifest — a
