@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/damacus/k8s-sideca-rs/compare/v0.2.6...v0.2.7) (2026-12-26)
+
+
+### Bug Fixes
+
+* gate Renovate automerge on age and CI ([0352f60](https://github.com/damacus/k8s-sideca-rs/commit/0352f6050fb73f8fc97facac9bd91b4dbd68bb1c))
+
 ## [0.2.6](https://github.com/damacus/k8s-sideca-rs/compare/v0.2.5...v0.2.6) (2026-10-29)
 
 
